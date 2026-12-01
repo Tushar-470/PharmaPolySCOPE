@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report a bug, numerical discrepancy, UI glitch, or installation issue in PharmaPolySCOPE
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Clear summary of what happened vs what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps / Minimal Input to Reproduce
+      description: Share command (`pharmapolyscope screen ...`), Python snippet, or API payload (anonymized if needed).
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Windows 11 / Ubuntu 22.04, Python 3.12, rdkit 2026.3.5"
+    validations:
+      required: false

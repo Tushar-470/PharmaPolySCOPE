@@ -1,0 +1,41 @@
+{
+  "title": "PharmaPolySCOPE: Drug- and Polymer-Agnostic Computational Polymer Screening and Multi-Criteria Optimization Platform for Amorphous Solid Dispersions",
+  "upload_type": "software",
+  "description": "<p><strong>PharmaPolySCOPE</strong> (Pharmaceutical Polymer Screening and Computational Optimization Platform) is an open-source, drug- and polymer-agnostic decision-support engine for screening candidate carriers and excipients in amorphous solid dispersions (ASDs).</p><p><strong>Author:</strong> Tushar Mathapati (ORCID: 0009-0001-8566-7589)</p><p><strong>Key Features:</strong> Multi-physics compatibility scoring (Hansen Solubility Parameters, Flory-Huggins interaction parameter, RDKit 2D descriptors with copolymer support, Gordon-Taylor/Simha-Boyer Tg), Dynamic Variable-K Correlation PCA, metric-tensor SP-PRP-TOPSIS with 4x4 physical-space AHP weighting, 10,000-replicate Monte Carlo uncertainty propagation, Morris global sensitivity analysis, a FastAPI + React web application, automated PDF/XLSX/JSON/Markdown technical reporting, and reproducible v1.5 golden regression controls.</p>",
+  "creators": [
+    {
+      "name": "Mathapati, Tushar",
+      "orcid": "0009-0001-8566-7589",
+      "affiliation": "Dr. D. Y. Patil College of Pharmacy, Akurdi, Pune, India"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "amorphous solid dispersion",
+    "polymer screening",
+    "pharmaceutical formulation",
+    "Flory-Huggins interaction parameter",
+    "Hansen solubility parameters",
+    "Gordon-Taylor equation",
+    "SP-PRP-TOPSIS",
+    "Analytic Hierarchy Process",
+    "Monte Carlo uncertainty quantification",
+    "Morris sensitivity analysis",
+    "cheminformatics",
+    "PharmaPolySCOPE",
+    "Tushar Mathapati"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Tushar-470/PharmaPolySCOPE",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tushar-470.github.io/PharmaPolySCOPE/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

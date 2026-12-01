@@ -1,0 +1,16 @@
+name: Feature / Excipient Data Request
+description: Propose a new scientific module, UI improvement, or literature-curated drug/polymer profile
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Enhancement or Reference Profile
+      description: Describe the feature, equation, or curated drug/polymer profile (with DOIs/CoA references).
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Scientific Rationale
+      description: Why does this improve ASD polymer screening or reproducibility?

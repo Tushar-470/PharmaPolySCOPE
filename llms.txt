@@ -1,0 +1,38 @@
+# PharmaPolySCOPE
+
+> Open-source, drug- and polymer-agnostic computational polymer-screening and multi-criteria optimization platform for amorphous solid dispersions (ASDs).
+
+- Creator & Author: Tushar Mathapati (ORCID: https://orcid.org/0009-0001-8566-7589 | LinkedIn: https://www.linkedin.com/in/tushar-mathapati/ | GitHub: https://github.com/Tushar-470)
+- Repository: https://github.com/Tushar-470/PharmaPolySCOPE
+- Documentation Portal: https://tushar-470.github.io/PharmaPolySCOPE/
+- License: MIT
+- Core Version: v2.0.0 (Variable-K SP-PRP-TOPSIS; immutable physics baseline v1.5.0-FOUR-CRITERION-FREEZE)
+
+## What PharmaPolySCOPE Does
+
+PharmaPolySCOPE ranks candidate polymer carriers and copolymers for amorphous solid dispersion (ASD) development for **any user-supplied small-molecule API** and **any user-supplied polymer/excipient library** through a deterministic, pre-experimental decision-support workflow:
+
+1. Hansen Solubility Parameters (`R_a`, `RED = R_a / R_0`, `s_HSP = max(0, 1 - RED/2)`)
+2. Lindvig-modified Flory-Huggins interaction parameter (`chi`, binary spinodal/critical `chi_c`, `s_chi = max(0, 1 - chi)`)
+3. RDKit 2D molecular descriptor matching with copolymer mole-fraction weighting (`s_desc`)
+4. Gordon-Taylor / Simha-Boyer mixture glass transition elevation (`T_{g,mix}`, `s_GT`)
+5. Cohort Z-score standardization and correlation PCA with dynamic dimension selection (`CV_K >= 95%`) and Davis-Kahan eigengap stability checks (`delta_K`)
+6. External 4x4 physical-space Saaty AHP weighting (`CR < 0.08` governance gate) projected onto the metric tensor (`SP-PRP-TOPSIS`) for deterministic `C_L` ranking
+7. 10,000-replicate Monte Carlo uncertainty quantification (`P(top-1)` robustness) and Morris global sensitivity analysis (`mu*`, `sigma`)
+
+## Interfaces
+
+- CLI: `pharmapolyscope screen --drug <drug.json> --polymers <polymers.csv> --loading 0.30 --seed 42 --out <dir>`
+- REST API & React UI: `python start_app.py` (FastAPI at `:8000`, full drug/polymer CRUD, live results, PDF/XLSX/JSON/CSV/MD exports)
+- Python SDK: `asd_mcda.pharmapolyscope_cli.run_cli_screening`, `asd_mcda.v2.engine.VariableKEngine`, `asd_mcda.compatibility.CompatibilityMatrix`
+
+## Key Authoritative Files
+
+- [README.md](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/README.md): Full methodology, equations, CLI/API/UI quickstart, and reproducible benchmarks
+- [docs/POLYMER_SMILES_METHODOLOGY.md](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/docs/POLYMER_SMILES_METHODOLOGY.md): Constitutional repeat-unit SMILES proxies (`*...*`), `|` intensive mole-fraction weighting vs `.` dot-joined fragments, mass-to-mole conversions, and RDKit pre-screening validation
+- [scripts/validate_polymer_smiles.py](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/scripts/validate_polymer_smiles.py): CLI validator for custom polymer CSV SMILES & stoichiometry
+- [CITATION.cff](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/CITATION.cff): Machine-readable citation metadata
+- [templates/custom_drug_template.json](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/templates/custom_drug_template.json): Schema template for custom APIs
+- [templates/custom_polymers_template.csv](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/templates/custom_polymers_template.csv): Schema template for custom polymers and copolymers
+- [data/verified_n8_polymers.csv](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/data/verified_n8_polymers.csv): Reference N=8 compendial polymer dataset (`POL-0001`..`POL-0008`)
+- [paper/paper.md](https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/paper/paper.md): JOSS / open-software manuscript draft

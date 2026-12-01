@@ -1,0 +1,11 @@
+services:
+  pharmapolyscope:
+    build: .
+    container_name: pharmapolyscope-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/user_drugs:/app/data/user_drugs
+      - ./data/user_polymers.csv:/app/data/user_polymers.csv
+      - ./data/analyses:/app/data/analyses
+    restart: unless-stopped

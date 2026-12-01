@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" role="img" aria-label="PharmaPolySCOPE Drug- and Polymer-Agnostic Variable-K SP-PRP-TOPSIS Computational Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF6F8"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B3D4C"/>
+      <stop offset="100%" stop-color="#147A8C"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#147A8C"/>
+    </marker>
+    <style>
+      .title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 700; fill: #0B3D4C; font-size: 16px; }
+      .sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 500; fill: #475569; font-size: 12px; }
+      .cardTitle { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 700; fill: #FFFFFF; font-size: 13.5px; }
+      .cardBody { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 400; fill: #E2F1F4; font-size: 11px; }
+      .lightTitle { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 700; fill: #1A2332; font-size: 13.5px; }
+      .lightBody { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 400; fill: #334155; font-size: 11px; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #0B3D4C; font-weight: 600; }
+      .badgeTxt { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-weight: 700; fill: #0B3D4C; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="420" rx="14" fill="url(#bgGrad)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" class="title">PharmaPolySCOPE v2.0.0 — Drug- &amp; Polymer-Agnostic Variable-K SP-PRP-TOPSIS Architecture</text>
+  <text x="28" y="54" class="sub">Zero silent physical fallbacks · Correlation PCA with dynamic K retention · Metric-tensor TOPSIS · 10,000-replicate UQ &amp; Morris SA</text>
+
+  <!-- Column 1: Inputs -->
+  <rect x="28" y="80" width="196" height="145" rx="10" fill="#FFFFFF" stroke="#147A8C" stroke-width="1.8"/>
+  <rect x="28" y="80" width="196" height="32" rx="10" fill="url(#tealCard)"/>
+  <text x="42" y="101" class="cardTitle">1. Custom Inputs</text>
+  <text x="42" y="132" class="lightTitle">Any Small-Molecule API</text>
+  <text x="42" y="150" class="lightBody">SMILES, Tm, Tg, ρ, Vm, HSP, R₀</text>
+  <text x="42" y="176" class="lightTitle">Any Polymer Library</text>
+  <text x="42" y="194" class="lightBody">Homopolymers &amp; copolymers (w|w)</text>
+  <text x="42" y="211" class="mono">RDKit valence + Mn optionality</text>
+
+  <!-- Gate box under Column 1 -->
+  <rect x="28" y="242" width="196" height="90" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="42" y="264" class="lightTitle">Governance Modes</text>
+  <text x="42" y="284" class="lightBody">• research: validated only</text>
+  <text x="42" y="302" class="lightBody">• exploratory: draft sandboxes</text>
+  <text x="42" y="320" class="mono">0 silent defaults enforced</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="224" y1="152" x2="254" y2="152" stroke="#147A8C" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 2: 4 Physical Axes -->
+  <rect x="256" y="80" width="212" height="252" rx="10" fill="#FFFFFF" stroke="#147A8C" stroke-width="1.8"/>
+  <rect x="256" y="80" width="212" height="32" rx="10" fill="url(#tealCard)"/>
+  <text x="270" y="101" class="cardTitle">2. Four Physical Axes (S)</text>
+
+  <rect x="270" y="124" width="184" height="42" rx="6" fill="#F0F9FA" stroke="#BAE6FD"/>
+  <text x="280" y="142" class="badgeTxt">s_HSP — Hansen Affinity</text>
+  <text x="280" y="158" class="lightBody">Ra, RED = Ra/R₀ (Diagnostic 1)</text>
+
+  <rect x="270" y="174" width="184" height="42" rx="6" fill="#F0F9FA" stroke="#BAE6FD"/>
+  <text x="280" y="192" class="badgeTxt">s_χ — Flory–Huggins χ</text>
+  <text x="280" y="208" class="lightBody">Lindvig α=0.60, χ &lt; χc (Diag. 2)</text>
+
+  <rect x="270" y="224" width="184" height="42" rx="6" fill="#F0F9FA" stroke="#BAE6FD"/>
+  <text x="280" y="242" class="badgeTxt">s_desc — RDKit 2D Matching</text>
+  <text x="280" y="258" class="lightBody">Weighted repeat-unit synergy</text>
+
+  <rect x="270" y="274" width="184" height="42" rx="6" fill="#F0F9FA" stroke="#BAE6FD"/>
+  <text x="280" y="292" class="badgeTxt">s_GT — Gordon–Taylor Tg,mix</text>
+  <text x="280" y="308" class="lightBody">Simha–Boyer K + ΔTg margin</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="468" y1="185" x2="498" y2="185" stroke="#147A8C" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 3: Dynamic-K & SP-PRP-TOPSIS -->
+  <rect x="500" y="80" width="218" height="252" rx="10" fill="#FFFFFF" stroke="#147A8C" stroke-width="1.8"/>
+  <rect x="500" y="80" width="218" height="32" rx="10" fill="url(#tealCard)"/>
+  <text x="514" y="101" class="cardTitle">3. Dynamic-K SP-PRP-TOPSIS</text>
+
+  <text x="514" y="132" class="lightTitle">Cohort Z-Score &amp; Corr PCA</text>
+  <text x="514" y="150" class="lightBody">Min K where cum. variance ≥ 95%</text>
+  <text x="514" y="168" class="mono">Davis–Kahan eigengap δK ≥ 0.03</text>
+
+  <line x1="514" y1="182" x2="704" y2="182" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="514" y="202" class="lightTitle">External 4×4 Physical AHP</text>
+  <text x="514" y="220" class="lightBody">Direct weights w on physical S</text>
+  <text x="514" y="238" class="mono">Saaty CR &lt; 0.08 governance gate</text>
+
+  <line x1="514" y1="252" x2="704" y2="252" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="514" y="272" class="lightTitle">Metric-Tensor Closeness (CL)</text>
+  <text x="514" y="290" class="lightBody">T = Z·VK , M = W¹/²·VK (D⁺, D⁻)</text>
+  <text x="514" y="308" class="mono">Truncation audit D²_full vs D²_K</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="718" y1="185" x2="748" y2="185" stroke="#147A8C" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 4: UQ & Sensitivity -->
+  <rect x="750" y="80" width="180" height="252" rx="10" fill="#FFFFFF" stroke="#147A8C" stroke-width="1.8"/>
+  <rect x="750" y="80" width="180" height="32" rx="10" fill="url(#tealCard)"/>
+  <text x="764" y="101" class="cardTitle">4. UQ &amp; Sensitivity</text>
+
+  <text x="764" y="132" class="lightTitle">Monte Carlo (N = 10,000)</text>
+  <text x="764" y="150" class="lightBody">Per-replicate PCA &amp; K</text>
+  <text x="764" y="168" class="lightBody">Log-space AHP perturbation</text>
+  <text x="764" y="186" class="mono">P(top-1), E[Rank], P(K=k)</text>
+
+  <line x1="764" y1="204" x2="916" y2="204" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="764" y="226" class="lightTitle">Morris Screening (r = 10)</text>
+  <text x="764" y="244" class="lightBody">Global elementary effects</text>
+  <text x="764" y="262" class="lightBody">Mean influence (μ*) &amp;</text>
+  <text x="764" y="280" class="lightBody">Non-linear interaction (σ)</text>
+  <text x="764" y="308" class="mono">Zero cached PCA proxies</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="930" y1="185" x2="958" y2="185" stroke="#147A8C" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 5: Outputs -->
+  <rect x="960" y="80" width="132" height="252" rx="10" fill="url(#tealCard)" stroke="#0B3D4C" stroke-width="1.5"/>
+  <text x="974" y="108" class="cardTitle">5. Audit Outputs</text>
+  <text x="974" y="138" class="cardBody">• CLI (`pharmapolyscope`)</text>
+  <text x="974" y="162" class="cardBody">• FastAPI + React UI</text>
+  <text x="974" y="186" class="cardBody">• 14-Page PDF Report</text>
+  <text x="974" y="210" class="cardBody">• JSON / CSV / XLSX / MD</text>
+  <text x="974" y="234" class="cardBody">• 300 DPI PNG Plots</text>
+  <text x="974" y="270" class="cardTitle">Cryptographic Seal</text>
+  <text x="974" y="290" class="cardBody">SHA-256 Fingerprint &amp;</text>
+  <text x="974" y="308" class="cardBody">Provenance Manifest</text>
+
+  <!-- Footer Strip -->
+  <text x="28" y="372" class="sub">Epistemological Scope: Pre-experimental computational candidate prioritization. P(top-1) measures model-space selection robustness, requiring prospective laboratory validation (DSC, PXRD, dissolution).</text>
+  <text x="28" y="394" class="mono">Repository: github.com/Tushar-470/PharmaPolySCOPE   |   Verified Baseline Preservation: 71 v1.5 Golden Files + 7 Shared Compatibility Files Intact (MIT License)</text>
+</svg>

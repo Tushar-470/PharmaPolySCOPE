@@ -1,0 +1,3 @@
+polymer_id,polymer_name,abbreviation,polymer_family,polymer_class,regulatory_status,mn_da,mw_da,pdi,tg_k,density_g_cm3,hsp_delta_d,hsp_delta_p,hsp_delta_h,functional_groups,monomer_smiles,copolymer_mole_fractions,validation_status
+CUST-POL-01,Custom Homopolymer Carrier,CUST_HOMO,vinylic,neutral,FDA_IID,45000,55000,1.22,415.15,1.21,18.4,8.6,10.2,lactam|carbonyl,*CC(*)N1CCCC1=O,,draft
+CUST-POL-02,Custom Copolymer Carrier,CUST_COPO,acrylic,enteric,USP_NF,,75000,1.80,393.15,1.26,18.1,9.0,10.4,carboxyl|ester,*CC(*)(C)C(=O)O|*CC(*)(C)C(=O)OC,0.5|0.5,draft

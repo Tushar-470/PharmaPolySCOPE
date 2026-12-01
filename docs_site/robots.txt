@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tushar-470.github.io/PharmaPolySCOPE/sitemap.xml

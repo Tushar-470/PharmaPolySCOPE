@@ -1,0 +1,15 @@
+# PharmaPolySCOPE
+
+> Open-source, drug- and polymer-agnostic computational polymer-screening and multi-criteria optimization platform for amorphous solid dispersions (ASDs).
+
+- Creator & Author: Tushar Mathapati (ORCID: https://orcid.org/0009-0001-8566-7589 | LinkedIn: https://www.linkedin.com/in/tushar-mathapati/ | GitHub: https://github.com/Tushar-470)
+- Repository: https://github.com/Tushar-470/PharmaPolySCOPE
+- Documentation Portal: https://tushar-470.github.io/PharmaPolySCOPE/
+- License: MIT
+- Release: v2.0.0 (Variable-K SP-PRP-TOPSIS)
+
+Run any small-molecule API against any custom homopolymer or copolymer CSV with zero silent fallbacks, dynamic-K correlation PCA, external 4x4 physical-space Saaty AHP weighting, metric-tensor SP-PRP-TOPSIS closeness ranking, 10,000-replicate Monte Carlo uncertainty quantification, and Morris elementary-effects sensitivity analysis.
+
+- Full Documentation & Equations: https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/README.md
+- Polymer SMILES & Copolymer Guide: https://github.com/Tushar-470/PharmaPolySCOPE/blob/main/docs/POLYMER_SMILES_METHODOLOGY.md
+- Validation CLI: `python scripts/validate_polymer_smiles.py --csv data/verified_n8_polymers.csv`
