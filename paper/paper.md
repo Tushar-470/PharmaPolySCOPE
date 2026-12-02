@@ -46,6 +46,6 @@ All outputs explicitly report pre-experimental computational boundaries—$P(\te
 
 # Availability
 
-PharmaPolySCOPE is distributed under the MIT License at <https://github.com/Tushar-470/PharmaPolySCOPE> with interactive documentation at <https://tushar-470.github.io/PharmaPolySCOPE/>.
+PharmaPolySCOPE is distributed under the MIT License at <https://github.com/Tushar-470/PharmaPolySCOPE>, archived on Zenodo at DOI [`10.5281/zenodo.24736025`](https://doi.org/10.5281/zenodo.24736025) (Concept DOI: `10.5281/zenodo.24736024`), with interactive documentation at <https://tushar-470.github.io/PharmaPolySCOPE/>.
 
 # References

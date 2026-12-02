@@ -8,7 +8,15 @@ authors:
     orcid: "https://orcid.org/0009-0001-8566-7589"
     website: "https://www.linkedin.com/in/tushar-mathapati/"
 version: "2.0.0"
-date-released: "2026-11-30"
+doi: "10.5281/zenodo.24736025"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24736025"
+    description: "Zenodo archive for PharmaPolySCOPE v2.0.0"
+  - type: doi
+    value: "10.5281/zenodo.24736024"
+    description: "Zenodo Concept DOI representing all versions of PharmaPolySCOPE"
+date-released: "2026-12-02"
 url: "https://tushar-470.github.io/PharmaPolySCOPE/"
 repository-code: "https://github.com/Tushar-470/PharmaPolySCOPE"
 license: "MIT"

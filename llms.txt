@@ -5,6 +5,7 @@
 - Creator & Author: Tushar Mathapati (ORCID: https://orcid.org/0009-0001-8566-7589 | LinkedIn: https://www.linkedin.com/in/tushar-mathapati/ | GitHub: https://github.com/Tushar-470)
 - Repository: https://github.com/Tushar-470/PharmaPolySCOPE
 - Documentation Portal: https://tushar-470.github.io/PharmaPolySCOPE/
+- Zenodo Archive DOI (v2.0.0): https://doi.org/10.5281/zenodo.24736025 (Concept DOI: https://doi.org/10.5281/zenodo.24736024)
 - License: MIT
 - Core Version: v2.0.0 (Variable-K SP-PRP-TOPSIS; immutable physics baseline v1.5.0-FOUR-CRITERION-FREEZE)
 

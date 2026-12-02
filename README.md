@@ -11,10 +11,13 @@
     <a href="https://github.com/Tushar-470">GitHub (@Tushar-470)</a>
     &nbsp;·&nbsp;
     <a href="https://tushar-470.github.io/PharmaPolySCOPE/">Documentation Portal</a>
+    &nbsp;·&nbsp;
+    <a href="https://doi.org/10.5281/zenodo.24736025">Zenodo DOI</a>
   </p>
 
   <p>
     <a href="https://github.com/Tushar-470/PharmaPolySCOPE/actions/workflows/ci.yml"><img src="https://github.com/Tushar-470/PharmaPolySCOPE/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
+    <a href="https://doi.org/10.5281/zenodo.24736025"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24736025.svg" alt="DOI 10.5281/zenodo.24736025" /></a>
     <a href="https://tushar-470.github.io/PharmaPolySCOPE/"><img src="https://img.shields.io/badge/Docs-GitHub%20Pages-147A8C.svg" alt="Docs Portal" /></a>
     <a href="https://colab.research.google.com/github/Tushar-470/PharmaPolySCOPE/blob/main/examples/quickstart_colab.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a>
     <img src="https://img.shields.io/badge/Version-v2.0.0-0B3D4C.svg" alt="Version v2.0.0" />
@@ -302,6 +305,7 @@ Department of Pharmaceutics, Dr. D. Y. Patil College of Pharmacy, Akurdi, Pune, 
 - **LinkedIn**: [`linkedin.com/in/tushar-mathapati`](https://www.linkedin.com/in/tushar-mathapati/)
 - **GitHub**: [`@Tushar-470`](https://github.com/Tushar-470)
 - **Interactive Portal**: [`tushar-470.github.io/PharmaPolySCOPE`](https://tushar-470.github.io/PharmaPolySCOPE/)
+- **Zenodo DOI (`v2.0.0`)**: [`10.5281/zenodo.24736025`](https://doi.org/10.5281/zenodo.24736025) (Concept DOI for all versions: [`10.5281/zenodo.24736024`](https://doi.org/10.5281/zenodo.24736024))
 
 ### How to Cite
 
@@ -313,8 +317,10 @@ Citation metadata is maintained in [`CITATION.cff`](CITATION.cff) (and Zenodo me
   title        = {{PharmaPolySCOPE: Open-Source, Drug- and Polymer-Agnostic Computational Screening Platform for Amorphous Solid Dispersions}},
   year         = {2026},
   version      = {2.0.0},
-  url          = {https://github.com/Tushar-470/PharmaPolySCOPE},
-  note         = {ORCID: 0009-0001-8566-7589; Documentation: https://tushar-470.github.io/PharmaPolySCOPE/},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24736025},
+  url          = {https://doi.org/10.5281/zenodo.24736025},
+  note         = {Concept DOI: 10.5281/zenodo.24736024; ORCID: 0009-0001-8566-7589; Repository: https://github.com/Tushar-470/PharmaPolySCOPE},
   license      = {MIT}
 }
 ```
